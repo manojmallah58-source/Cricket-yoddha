@@ -204,14 +204,14 @@
       "iframeSrc": "https://cricket-yoddha-live.pages.dev/?url=https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd&keys=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
     },
     {
-      "id": "TNT",
+      "id": "TNT1",
       "name": "TNT SPORTS 1",
       "category": "World Wide",
       "type": "iframe",
       "iframeSrc": "https://cricket-yoddha-live.pages.dev/?url=https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?&keys=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
     },
     {
-      "id": "TNT2",
+      "id": "TNT",
       "name": "TNT SPORTS 2",
       "category": "World Wide",
       "type": "iframe",
