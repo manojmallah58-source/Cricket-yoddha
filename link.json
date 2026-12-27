@@ -149,10 +149,10 @@
     },
     {
       "id": "IP4",
-      "name": "TEN SPORTS (IOS)",
+      "name": "FOX CRICKET (IOS)",
       "category": "iPhone",
       "type": "iframe",
-      "iframeSrc": "https://ily-7hy.pages.dev/mk/?url=https://live.msnetworks.net/ten-sports/master.m3u8"
+      "iframeSrc": "https://sportlink-json.pages.dev/IOS?url=https://sxcce.dpdns.org/live/89860.m3u8"
     },
     {
       "id": "IP6",
